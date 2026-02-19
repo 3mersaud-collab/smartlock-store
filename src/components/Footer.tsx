@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="container py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-lg font-bold mb-3">LIILSA</h3>
+            <h3 className="text-lg font-bold mb-3">liiltech</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
               حلول أمنية ذكية لحماية منزلك وسيارتك. منتجات مختارة بعناية مع ضمان الجودة.
             </p>
@@ -31,7 +31,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="border-t border-border mt-8 pt-6 text-center text-xs text-muted-foreground">
-          © {new Date().getFullYear()} LIILSA. جميع الحقوق محفوظة.
+          {"© "}{new Date().getFullYear()}{" liiltech. جميع الحقوق محفوظة."}
         </div>
       </div>
     </footer>

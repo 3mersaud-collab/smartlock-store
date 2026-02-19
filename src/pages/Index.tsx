@@ -39,6 +39,7 @@ const Index = () => {
                 <ProductCard
                   key={p.id}
                   id={p.id}
+                  name={p.name}
                   name_ar={p.name_ar}
                   price={p.price}
                   original_price={p.original_price}
