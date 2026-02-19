@@ -7,6 +7,7 @@ import { useCart } from "@/lib/cart";
 import { Button } from "@/components/ui/button";
 import { ShoppingBag, ChevronLeft, Check } from "lucide-react";
 import { motion } from "framer-motion";
+import { getProductImage } from "@/lib/productImages";
 
 const ProductPage = () => {
   const { id } = useParams();
@@ -28,7 +29,7 @@ const ProductPage = () => {
 
   const handleAdd = () => {
     if (!product) return;
-    addItem({ id: product.id, name_ar: product.name_ar, price: product.price, image_url: product.image_url || "/placeholder.svg" });
+    addItem({ id: product.id, name_ar: product.name_ar, price: product.price, image_url: getProductImage(product.image_url, product.name, product.name_ar) });
     setAdded(true);
     setTimeout(() => setAdded(false), 2000);
   };
@@ -59,9 +60,10 @@ const ProductPage = () => {
               className="aspect-square rounded-2xl bg-secondary overflow-hidden"
             >
               <img
-                src={product.image_url || "/placeholder.svg"}
+                src={getProductImage(product.image_url, product.name, product.name_ar)}
                 alt={product.name_ar}
-                className="h-full w-full object-contain p-8"
+                className="h-full w-full object-cover p-4"
+                onError={(e) => { (e.target as HTMLImageElement).src = "/products/outdoor-camera-4k.jpg"; }}
               />
             </motion.div>
 

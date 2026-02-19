@@ -36,7 +36,7 @@ const CartPage = () => {
             {items.map((item) => (
               <div key={item.id} className="flex gap-4 p-4 rounded-xl border border-border">
                 <div className="w-20 h-20 rounded-lg bg-secondary flex-shrink-0 overflow-hidden">
-                  <img src={item.image_url} alt={item.name_ar} className="w-full h-full object-contain p-2" />
+                  <img src={item.image_url} alt={item.name_ar} className="w-full h-full object-cover" onError={(e) => { (e.target as HTMLImageElement).src = "/products/outdoor-camera-4k.jpg"; }} />
                 </div>
                 <div className="flex-1 min-w-0">
                   <h3 className="text-sm font-medium line-clamp-2">{item.name_ar}</h3>

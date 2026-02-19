@@ -128,7 +128,7 @@ const AdminDashboard = () => {
     <div className="min-h-screen bg-secondary/30" dir="rtl">
       <header className="border-b border-border bg-background">
         <div className="container flex h-14 items-center justify-between">
-          <h1 className="font-bold">LIILSA - لوحة التحكم</h1>
+          <h1 className="font-bold">liiltech - لوحة التحكم</h1>
           <Button variant="ghost" size="sm" onClick={handleLogout}>
             <LogOut className="h-4 w-4 ml-1" /> خروج
           </Button>

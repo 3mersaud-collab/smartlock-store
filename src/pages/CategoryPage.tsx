@@ -38,7 +38,7 @@ const CategoryPage = () => {
           <h1 className="text-3xl font-bold mb-8">{category.name_ar}</h1>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 md:gap-6">
             {products.map((p) => (
-              <ProductCard key={p.id} id={p.id} name_ar={p.name_ar} price={p.price} original_price={p.original_price} image_url={p.image_url} />
+              <ProductCard key={p.id} id={p.id} name={p.name} name_ar={p.name_ar} price={p.price} original_price={p.original_price} image_url={p.image_url} />
             ))}
           </div>
         </div>

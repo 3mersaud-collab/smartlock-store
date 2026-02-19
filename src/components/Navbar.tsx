@@ -20,7 +20,7 @@ const Navbar = () => {
     <nav className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
       <div className="container flex h-14 items-center justify-between">
         <Link to="/" className="text-xl font-bold tracking-tight">
-          LIILSA
+          liiltech
         </Link>
 
         {/* Desktop nav */}
