@@ -30,7 +30,7 @@ const CheckoutPage = () => {
     
     setLoading(true);
     
-    const paymentMethod = form.city === "الرياض" ? "cod" : "bank_transfer";
+    const paymentMethod = "bank_transfer";
     
     const { error } = await supabase.from("orders").insert({
       customer_name: form.name,
@@ -100,17 +100,25 @@ const CheckoutPage = () => {
 
             <div className="rounded-xl border border-border p-6">
               <h2 className="font-semibold mb-3">طريقة الدفع</h2>
-              {isRiyadh ? (
-                <div className="rounded-lg bg-secondary p-4">
-                  <p className="text-sm font-medium">💵 الدفع عند الاستلام</p>
-                  <p className="text-xs text-muted-foreground mt-1">متاح لسكان الرياض فقط</p>
+              <div className="rounded-lg bg-secondary p-4 space-y-3">
+                <div className="flex items-center gap-2">
+                  <span className="text-xl">🏦</span>
+                  <div>
+                    <p className="text-sm font-medium">تحويل بنكي (دفع مقدم)</p>
+                    <p className="text-xs text-muted-foreground mt-1">
+                      بناءً على سياسة المتجر، يتم تنفيذ الطلبات بعد استلام التحويل البنكي لضمان حجز المنتج من المورد.
+                    </p>
+                  </div>
                 </div>
-              ) : (
-                <div className="rounded-lg bg-secondary p-4">
-                  <p className="text-sm font-medium">🏦 تحويل بنكي قبل الشحن</p>
-                  <p className="text-xs text-muted-foreground mt-1">سيتم إرسال بيانات الحساب البنكي بعد تأكيد الطلب. التوصيل خلال يومين عمل.</p>
+                <div className="p-3 bg-background rounded border border-border text-xs space-y-1">
+                  <p><strong>خطوات الدفع:</strong></p>
+                  <ol className="list-decimal list-inside space-y-1">
+                    <li>أكد طلبك الآن بالضغط على الزر أدناه.</li>
+                    <li>سيتم التواصل معك عبر الواتساب لتزويدك ببيانات الحساب.</li>
+                    <li>بعد التحويل، سنقوم بشراء المنتج وشحنه لعنوانك فوراً.</li>
+                  </ol>
                 </div>
-              )}
+              </div>
             </div>
           </div>
 
