@@ -9,11 +9,10 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const categories = [
-    { name: "كاميرات مراقبة", slug: "security-cameras" },
-    { name: "أقفال ذكية", slug: "smart-locks" },
-    { name: "حساسات حركية", slug: "motion-sensors" },
-    { name: "أجهزة تتبع", slug: "gps-trackers" },
-    { name: "داش كام", slug: "dash-cams" },
+    { name: "أقفال ذكية بالبصمة", slug: "smart-locks" },
+    { name: "أقفال رمز وبطاقة", slug: "keypad-locks" },
+    { name: "داش كام أمامي", slug: "dash-cams" },
+    { name: "داش كام أمامي وخلفي", slug: "dual-dash-cams" },
   ];
 
   return (

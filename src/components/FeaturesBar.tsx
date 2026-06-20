@@ -3,7 +3,7 @@ import { Truck, CreditCard, Wrench, ShieldCheck } from "lucide-react";
 const features = [
   { icon: CreditCard, title: "دفع عند الاستلام", desc: "داخل الرياض" },
   { icon: Truck, title: "شحن سريع", desc: "جميع المناطق خلال يومين" },
-  { icon: Wrench, title: "خدمة تركيب", desc: "تركيب الأقفال 150 ر.س" },
+  { icon: Wrench, title: "تركيب متخصص", desc: "تركيب الأقفال والداش كام 150 ر.س" },
   { icon: ShieldCheck, title: "ضمان الجودة", desc: "منتجات أصلية مضمونة" },
 ];
 

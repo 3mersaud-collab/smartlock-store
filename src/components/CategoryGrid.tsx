@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { Camera, Lock, Radio, MapPin, Video, Smartphone, Laptop } from "lucide-react";
+import { Camera, Lock, Radio, MapPin, Video, Smartphone, Laptop, Fingerprint, Car } from "lucide-react";
 
 const iconMap: Record<string, React.ElementType> = {
-  Camera, Lock, Radio, MapPin, Video, Smartphone, Laptop
+  Camera, Lock, Radio, MapPin, Video, Smartphone, Laptop, Fingerprint, Car
 };
 
 interface Category {

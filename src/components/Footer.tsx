@@ -8,17 +8,16 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-bold mb-3">liiltech</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              حلول أمنية ذكية لحماية منزلك وسيارتك. منتجات مختارة بعناية مع ضمان الجودة.
+              متخصصون في أقفال الأبواب الذكية بالبصمة وكاميرات داش كام الاحترافية. منتجات أصلية مع خدمة تركيب متخصصة.
             </p>
           </div>
           <div>
             <h4 className="font-semibold mb-3 text-sm">الأقسام</h4>
             <div className="flex flex-col gap-2">
-              <Link to="/category/security-cameras" className="text-sm text-muted-foreground hover:text-foreground transition-colors">كاميرات مراقبة</Link>
-              <Link to="/category/smart-locks" className="text-sm text-muted-foreground hover:text-foreground transition-colors">أقفال ذكية</Link>
-              <Link to="/category/motion-sensors" className="text-sm text-muted-foreground hover:text-foreground transition-colors">حساسات حركية</Link>
-              <Link to="/category/gps-trackers" className="text-sm text-muted-foreground hover:text-foreground transition-colors">أجهزة تتبع</Link>
-              <Link to="/category/dash-cams" className="text-sm text-muted-foreground hover:text-foreground transition-colors">داش كام</Link>
+              <Link to="/category/smart-locks" className="text-sm text-muted-foreground hover:text-foreground transition-colors">أقفال ذكية بالبصمة</Link>
+              <Link to="/category/keypad-locks" className="text-sm text-muted-foreground hover:text-foreground transition-colors">أقفال رمز وبطاقة</Link>
+              <Link to="/category/dash-cams" className="text-sm text-muted-foreground hover:text-foreground transition-colors">داش كام أمامي</Link>
+              <Link to="/category/dual-dash-cams" className="text-sm text-muted-foreground hover:text-foreground transition-colors">داش كام أمامي وخلفي</Link>
             </div>
           </div>
           <div>
@@ -26,7 +25,8 @@ const Footer = () => {
             <div className="flex flex-col gap-2 text-sm text-muted-foreground">
               <p>📍 الدفع عند الاستلام - الرياض</p>
               <p>🚚 شحن لجميع مناطق المملكة خلال يومين</p>
-              <p>🔧 خدمة تركيب الأقفال - 150 ريال</p>
+              <p>🔧 خدمة تركيب احترافية - 150 ر.س</p>
+              <p>📞 واتساب: 0500000000</p>
             </div>
           </div>
         </div>
